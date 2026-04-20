@@ -1,0 +1,92 @@
+:root {
+    --cafe-oscuro: #5d4037;
+    --cafe-claro: #8d6e63;
+    --blanco-transparente: rgba(255, 255, 255, 0.9);
+}
+
+body {
+    background-image: url('../img/gato.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    padding-bottom: 100px; /* Espacio para que el footer no tape el botón */
+}
+
+#contenedor-registro {
+    background-color: var(--blanco-transparente);
+    width: 450px; /* Un poco más ancho para los dos bloques */
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 30px;
+    border: 3px solid var(--cafe-claro);
+}
+
+h1 {
+    text-align: center;
+    color: var(--cafe-oscuro);
+}
+
+fieldset {
+    border: 2px solid var(--cafe-claro);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+legend {
+    color: var(--cafe-oscuro);
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    color: var(--cafe-oscuro);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+.opciones-radio {
+    margin-top: 5px;
+    text-align: left;
+}
+
+.opciones-radio input {
+    width: auto; /* Para que no se estiren los circulitos de radio */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--cafe-oscuro);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button.secundario {
+    background-color: var(--cafe-claro);
+    margin-top: 10px;
+}
+
+footer {
+    background-color: var(--cafe-oscuro);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+}

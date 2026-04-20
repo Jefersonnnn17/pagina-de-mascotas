@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Spa de Mascotas - Acceso</title>
+    <link rel="stylesheet" href="css/styleindex.css">
+</head>
+<body>
+
+    <div id="caja-principal">
+        <h1>🐾 Spa de Mascotas</h1>
+        <p>Inicia sesión para cuidar a tu mejor amigo</p>
+        
+        <form action="forms/inicio.html">
+            <label>Correo Electrónico:</label>
+            <input type="email" name="correo" placeholder="ejemplo@correo.com" required>
+
+            <label>Contraseña:</label>
+            <input type="password" name="password" minlength="8" placeholder="min, 8 caracteres">
+            
+            <div class="olvido-pass">
+                <a href="forms/olvide.html">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button type="submit">Entrar al Spa</button>
+        </form>
+
+        <hr>
+
+        <p>¿Eres nuevo por aquí?</p>
+        <form action="forms/registro.html">
+            <button type="submit" class="boton-secundario">Registrar nueva cuenta</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>Todos los derechos reservados - FCPN UMSA Jeferson Espejo</p>
+    </footer>
+
+</body>
+</html>

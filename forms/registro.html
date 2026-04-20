@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro - Spa de Mascotas</title>
+    <link rel="stylesheet" href="../css/registro.css">
+</head>
+<body>
+
+    <div id="contenedor-registro">
+        <h1>Crea tu Cuenta 🐾</h1>
+        
+        <form action="../index.html">
+            <fieldset>
+                <legend>Datos del Usuario</legend>
+
+                <label>Tipo de Usuario:</label>
+                <select name="tipo_usuario" required>
+                    <option value="">Seleccione una opción</option>
+                    <option value="admin">Administrador</option>
+                    <option value="empleado">Empleado</option>
+                    <option value="cliente">Cliente</option>
+                </select>
+
+                <label>Nombre Completo:</label>
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+                <label>Teléfono:</label>
+                <input type="tel" name="telefono" placeholder="Número de celular" required minlength="9">
+
+                <label>Dirección:</label>
+                <input type="text" name="direccion" placeholder="Zona, Calle, Nro" required>
+
+                <label>Contraseña:</label>
+                <input type="password" name="clave" placeholder="Crea una clave" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Datos de la Mascota</legend>
+
+                <label>Nombre de la Mascota:</label>
+                <input type="text" name="nombre_mascota" required>
+
+                <label>Edad:</label>
+                <input type="number" name="edad_mascota" placeholder="Años" required>
+
+                <label>Especie:</label>
+                <input type="text" name="especie" placeholder="Ej: Perro, Gato, Conejo" required>
+
+                <label>Raza:</label>
+                <input type="text" name="raza" required>
+
+                <label>Carácter:</label>
+                <input type="text" name="caracter" placeholder="Amigable, inquieto, etc." required>
+
+                <label>Sexo:</label>
+                <select name="sexo_mascota" required>
+                    <option value="macho">Macho</option>
+                    <option value="hembra">Hembra</option>
+                </select>
+
+                <label>¿Acostumbrado al Spa?</label>
+                <div class="opciones-radio">
+                    <input type="radio" name="acostumbrado" value="si" required> Sí
+                    <input type="radio" name="acostumbrado" value="no"> No
+                </div>
+            </fieldset>
+
+            <button type="submit">Finalizar Registro</button>
+        </form>
+
+        <div class="boton-volver">
+            <form action="../index.html">
+                <button type="submit" class="secundario">Volver al inicio de sesión</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Todos los derechos reservados - FCPN UMSA Jeferson Espejo</p>
+    </footer>
+
+</body>
+</html>

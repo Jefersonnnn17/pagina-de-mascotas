@@ -1,0 +1,105 @@
+:root {
+    --cafe-oscuro: #5d4037;
+    --cafe-claro: #8d6e63;
+    --crema: #fff9c4;
+    --blanco-transparente: rgba(255, 255, 255, 0.9);
+}
+
+body {
+    /* Inserción de imagen de fondo */
+    background-image: url('../img/perros.jpg'); /* Cambia la ruta por tu imagen */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#caja-principal {
+    background-color: var(--blanco-transparente);
+    width: 350px;
+    margin: 60px auto; /* Centrado clásico */
+    padding: 30px;
+    
+    /* Bordes redondeados en lugar de esquinas rectas */
+    border-radius: 25px;
+    border: 3px solid var(--cafe-claro);
+    text-align: center;
+}
+
+h1 {
+    color: var(--cafe-oscuro);
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    color: var(--cafe-oscuro);
+    font-weight: bold;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid var(--cafe-claro);
+    /* Inputs también con bordes redondeados */
+    border-radius: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: var(--cafe-oscuro);
+    color: white;
+    border: none;
+    border-radius: 15px; /* Botones redondeados */
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--cafe-claro);
+}
+
+.boton-secundario {
+    background-color: var(--cafe-claro);
+    margin-top: 10px;
+}
+
+hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px dashed var(--cafe-claro);
+}
+
+footer {
+    background-color: var(--cafe-oscuro);
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    width: 100%;
+    
+    /* Posicionamiento al fondo */
+    position: fixed;
+    bottom: 0;
+}
+
+.olvido-pass {
+    text-align: right;
+    margin-top: 5px;
+}
+
+.olvido-pass a {
+    font-size: 12px;
+    color: var(--cafe-claro);
+    text-decoration: none;
+}
+
+.olvido-pass a:hover {
+    text-decoration: underline;
+}
